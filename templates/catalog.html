@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Каталог телефонов</title></head>
+<body>
+    <h1>Каталог телефонов</h1>
+    <a href="?sort=name">Сортировать по названию</a> |
+    <a href="?sort=min_price">Сортировать по цене (дешёвые)</a> |
+    <a href="?sort=max_price">Сортировать по цене (дорогие)</a>
+    <ul>
+        {% for phone in phones %}
+            <li><a href="{% url 'phone_detail' phone.slug %}">{{ phone.name }} - {{ phone.price }} руб.</a></li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

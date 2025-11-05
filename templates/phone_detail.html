@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ phone.name }}</title></head>
+<body>
+    <h1>{{ phone.name }}</h1>
+    <p>Цена: {{ phone.price }} руб.</p>
+    <p>Изображение: <img src="{{ phone.image }}" alt="{{ phone.name }}"></p>
+    <p>Дата выхода: {{ phone.release_date }}</p>
+    <p>LTE: {% if phone.lte_exists %}Да{% else %}Нет{% endif %}</p>
+    <a href="{% url 'catalog' %}">Назад к каталогу</a>
+</body>
+</html>
